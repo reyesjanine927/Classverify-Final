@@ -6,8 +6,8 @@ ClassVerify lets students log attendance in a classroom by scanning the barcode 
 
 | | |
 |---|---|
-| **Live app** | `TODO: paste the client .vercel.app URL` |
-| **Live API** | `TODO: paste the server .vercel.app URL` (try `/api/students`) |
+| **Live app** | https://classverify-final.vercel.app |
+| **Live API** | https://supabase.com/dashboard/project/woqahuwrznhzynktjlhe |
 | **Course** | WS1 · Web Systems and Technologies · BSIT 3B · Partido State University · AY 2026–2027, 1st Semester |
 | **Built on** | Our group's Database project (MySQL), converted to PostgreSQL |
 
@@ -15,10 +15,8 @@ ClassVerify lets students log attendance in a classroom by scanning the barcode 
 
 | Member | Role |
 |---|---|
-| `TODO: name` | `TODO: e.g. database and Supabase` |
-| `TODO: name` | `TODO: e.g. Express API` |
-| `TODO: name` | `TODO: e.g. React pages` |
-| `TODO: name` | `TODO: e.g. hosting and documentation` |
+| Ma. Janine P. Reyes | Developer: database conversion to PostgreSQL, Express API, React pages, Vercel and Supabase hosting, documentation |
+| Jimrex B. Lorenzana | Group member (Database project) |
 
 ## Tech stack
 
