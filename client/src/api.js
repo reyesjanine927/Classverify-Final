@@ -1,5 +1,4 @@
-// All fetch calls live here. Online: VITE_API_URL is the Vercel API. Locally: your laptop's Express.
-const BASE = import.meta.env.VITE_API_URL || "http://localhost:3000";
+const BASE = (import.meta.env.VITE_API_URL || "http://localhost:3000").replace(/\/+$/, "");
 const API = BASE + "/api";
 
 // Photos are stored in the database and served by the API; ?v= busts the cache after a retake.
